@@ -7,7 +7,7 @@
 
 use std::fs;
 use std::path::PathBuf;
-use std::time::{Duration, SystemTime};
+use std::time::{Duration, UNIX_EPOCH};
 
 use pard_tools::{Outcome, TOOLS, Workspace, run};
 
@@ -344,7 +344,7 @@ async fn glob_lists_paths_newest_first() {
     ] {
         let path = ws.root.join(name);
         fs::write(&path, "text\n").unwrap();
-        let at = SystemTime::now() - Duration::from_secs(age);
+        let at = UNIX_EPOCH + Duration::from_secs(1_700_000_000 - age);
         fs::File::options()
             .write(true)
             .open(&path)
