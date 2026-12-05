@@ -7,3 +7,6 @@ x86_64-unknown-linux-gnu = "fb3c10d02c3a1270fddc9c3984126cccb0779b9f2d15e31d74e2
 aarch64-apple-darwin = "7f8810a7e5c1b73d0168ce7af2c45fb402279e98e13d05d273eeae4f396b7365"
 
 [cache]
+
+[off]
+"core/cap" = "drover dropped the repo-wide line cap (#18); arch.toml's per-file size rules stay"

@@ -12,7 +12,7 @@ Closes #
 
 ## Line count
 
-<!-- `core/cap` before → after; `src/ net +N (budget +M)` and why. -->
+<!-- `src/ net +N (budget +M)` and why. -->
 
 ## Not verified
 

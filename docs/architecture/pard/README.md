@@ -178,7 +178,7 @@ pard (binary)      main, acp, turn, compact, store, usage
 
 ## Slices
 
-Each is one PR with its tests. The line counts are non-test Rust lines as `ci/cap.toml` counts them.
+Each is one PR with its tests. The line counts are non-test Rust lines in `crates/*/src`, blank lines and `#[cfg(test)]` tails skipped.
 
 | # | slice | files | lines |
 |---|---|---|---|

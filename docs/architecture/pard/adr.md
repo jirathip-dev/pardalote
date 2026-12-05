@@ -182,8 +182,8 @@ need: Claude through the `anthropic` provider file with an API key, and subscrip
 
 ### 8. Sizing, the cap and the success bar
 
-About 3,000 non-test source lines for a first usable version, by module in [README.md](README.md). `line_cap` is
-1,500 today. One raise to 3,400 (the estimate plus 13 %) in a `cap:` issue before slice 1.
+About 3,000 non-test source lines for a first usable version, by module in [README.md](README.md). The repo cap was
+1,500, raised once to 3,400 (the estimate plus 13 %) before slice 1; #18 removed the cap with drover's.
 
 Dependencies, all new to this repo: `agent-client-protocol` (the ACP side), `tokio` (the runtime, child
 processes, timers), `serde`, `serde_json`, `toml` (provider files), `regex` and `ignore` (`grep`, `glob`), `uuid`

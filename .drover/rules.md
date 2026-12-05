@@ -6,7 +6,6 @@
 - Don't push a failing test (enforced by: local/test)
 - Don't break the rustdoc build (enforced by: local/doc)
 - Don't add a dependency with a disallowed licence, an advisory or a duplicate version, or one .gatekeeper/deps.toml does not list with its reason (enforced by: rust/deny (deny.toml), core/deps)
-- Don't grow the non-test Rust lines in crates/*/src past `line_cap` (enforced by: core/cap (ci/cap.toml))
 - Don't grow a file past 2000 lines or a function past 105 unless the baseline lists it (enforced by: core/arch (.drover/arch.toml))
 - Don't commit a setup-specific name (home paths, tailnet hosts, private IPs, chat IDs) (enforced by: core/hygiene (the fleet's private names))
 - Don't push a GitHub workflow actionlint rejects (enforced by: core/actionlint)
