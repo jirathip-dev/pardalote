@@ -1,15 +1,7 @@
 crates/pard-model/Cargo.toml: unused dependency: tokio
-crates/pard-model/src/catalog.rs: pub fn load: only tests name it
-crates/pard-model/src/catalog.rs: pub struct Catalog: only tests name it
 crates/pard-model/src/types.rs: pub enum Delta: nothing names it
 crates/pard-model/src/types.rs: pub enum ModelError: nothing names it
 crates/pard-model/src/types.rs: pub struct Answer: nothing names it
 crates/pard-tools/src/lib.rs: pub const TOOLS: only tests name it
-crates/pard/Cargo.toml: unused dependency: agent-client-protocol
 crates/pard/Cargo.toml: unused dependency: futures
-crates/pard/Cargo.toml: unused dependency: pard-model
 crates/pard/Cargo.toml: unused dependency: pard-tools
-crates/pard/Cargo.toml: unused dependency: serde
-crates/pard/Cargo.toml: unused dependency: serde_json
-crates/pard/Cargo.toml: unused dependency: tokio
-crates/pard/Cargo.toml: unused dependency: uuid

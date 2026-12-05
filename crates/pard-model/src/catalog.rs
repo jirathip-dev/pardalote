@@ -231,6 +231,12 @@ impl Catalog {
         self.providers.values()
     }
 
+    /// The providers whose key is set in the environment.
+    pub fn keyed(&self) -> impl Iterator<Item = &Provider> {
+        self.providers()
+            .filter(|p| std::env::var_os(&p.key_env).is_some_and(|k| !k.is_empty()))
+    }
+
     /// The provider and model of an id `<provider file>/<model id>`.
     ///
     /// # Errors
