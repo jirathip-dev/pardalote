@@ -3,6 +3,13 @@ integration = "staging"
 
 [cache]
 
+[scope]
+graphs = ["cargo"]
+ignore = ["docs/**", "**/*.md"]
+
+[docs]
+watch = [".gatekeeper/config.toml"]
+
 [pin]
 version = "1.12.0"
 aarch64-apple-darwin = "2cc3ca108bf69892dbb4417e5574b353c1a69d26fb998183dfb0e1d9029711d9"
