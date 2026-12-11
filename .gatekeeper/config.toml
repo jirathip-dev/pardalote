@@ -1,12 +1,9 @@
 packs = ["core", "rust"]
 integration = "staging"
 
-[pin]
-version = "1.7.0"
-x86_64-unknown-linux-gnu = "fb3c10d02c3a1270fddc9c3984126cccb0779b9f2d15e31d74e204555a238cbb"
-aarch64-apple-darwin = "7f8810a7e5c1b73d0168ce7af2c45fb402279e98e13d05d273eeae4f396b7365"
-
 [cache]
 
-[off]
-"core/cap" = "drover dropped the repo-wide line cap (#18); arch.toml's per-file size rules stay"
+[pin]
+version = "1.12.0"
+aarch64-apple-darwin = "2cc3ca108bf69892dbb4417e5574b353c1a69d26fb998183dfb0e1d9029711d9"
+x86_64-unknown-linux-gnu = "f34ec2a02ce7a9541914b611b88f5ce108983aa44bf92a0c10ae14c81dc07722"
